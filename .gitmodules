@@ -16,12 +16,12 @@
 [submodule "extensions/PageForms"]
 	path = extensions/PageForms
 	url = git@github.com:wikimedia/mediawiki-extensions-PageForms.git
-	branch = REL1_46
+	branch = master
 
 [submodule "extensions/Cargo"]
 	path = extensions/Cargo
 	url = git@github.com:wikimedia/mediawiki-extensions-Cargo.git
-	branch = REL1_46
+	branch = master
 
 [submodule "extensions/EmbedVideo"]
 	path = extensions/EmbedVideo
